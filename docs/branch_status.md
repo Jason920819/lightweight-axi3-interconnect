@@ -42,12 +42,12 @@ is uploaded as the `final-integration-result` Actions artifact.
 
 ## Preserved independent work
 
-- [Optimization-attempts](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/tree/Optimization-attempts): teammate skid-buffer, FIFO, 16-beat and clock-gating experiments, including [its PPA report](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/blob/Optimization-attempts/docs/ppa_comparison.md). No commits are merged from this branch.
-- [structure_rework](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/tree/structure_rework): separate proposal; branch, head and PR #2 are unchanged.
-- [feature/optional-four-beat](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/tree/feature/optional-four-beat): retained optional experiment, not selected final functionality.
+- [Optimization-attempts](https://github.com/Jason920819/lightweight-axi3-interconnect/tree/Optimization-attempts): teammate skid-buffer, FIFO, 16-beat and clock-gating experiments, including [its PPA report](https://github.com/Jason920819/lightweight-axi3-interconnect/blob/Optimization-attempts/docs/ppa_comparison.md). No commits are merged from this branch.
+- [structure_rework](https://github.com/Jason920819/lightweight-axi3-interconnect/tree/structure_rework): separate proposal; the branch head is unchanged.
+- [feature/optional-four-beat](https://github.com/Jason920819/lightweight-axi3-interconnect/tree/feature/optional-four-beat): retained optional experiment, not selected final functionality.
 
 All baseline, verification, implementation, architecture, validation and
-organization branches remain available as provenance. Their number does not
+organization branches remain available as provenance in the original private repository. Their number does not
 mean that newcomers need to choose between them: main's README is the entry.
 Do not delete or reset somebody else's branch as a cleanup step.
 

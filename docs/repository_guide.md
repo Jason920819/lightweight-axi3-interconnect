@@ -33,10 +33,10 @@ code at `3a90aea52bf7bd52c296196f7f0b350dada4011f`; original baseline pins
 
 The [before inventory](../results/repository_delivery/run_2026-11-30/inventory_before.json)
 records every observed branch head and baseline tag object. Independent teammate
-work stays on [Optimization-attempts](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/tree/Optimization-attempts),
-including its [DC-only report](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/blob/Optimization-attempts/docs/ppa_comparison.md).
+work stays on [Optimization-attempts](https://github.com/Jason920819/lightweight-axi3-interconnect/tree/Optimization-attempts),
+including its [DC-only report](https://github.com/Jason920819/lightweight-axi3-interconnect/blob/Optimization-attempts/docs/ppa_comparison.md).
 Its skid/FIFO/16-beat/clock-gating changes are not merged into the selected Parallel read/write design.
-The separate [structure_rework](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/tree/structure_rework)
+The separate [structure_rework](https://github.com/Jason920819/lightweight-axi3-interconnect/tree/structure_rework)
 branch is linked only. No branches/tags are deleted, reset or force-pushed.
 
 ## Explicit builds and tests

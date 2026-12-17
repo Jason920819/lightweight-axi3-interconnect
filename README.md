@@ -67,11 +67,11 @@ checks; cycle throughput and simulation clock are not achieved hardware Fmax.
 
 ## Independent teammate work
 
-[Optimization-attempts](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/tree/Optimization-attempts)
+[Optimization-attempts](https://github.com/Jason920819/lightweight-axi3-interconnect/tree/Optimization-attempts)
 contains the teammate's independent skid-buffer/FIFO, 16-beat and clock-gating experiments;
-see its [PPA comparison](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/blob/Optimization-attempts/docs/ppa_comparison.md).
+see its [PPA comparison](https://github.com/Jason920819/lightweight-axi3-interconnect/blob/Optimization-attempts/docs/ppa_comparison.md).
 Its DC-only estimates use different constraints and are not pooled with our post-route table.
-[structure_rework](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/tree/structure_rework)
+[structure_rework](https://github.com/Jason920819/lightweight-axi3-interconnect/tree/structure_rework)
 is a separate branch with its own status. Neither branch is modified or merged here.
 
 ## Integration and history

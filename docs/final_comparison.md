@@ -87,7 +87,7 @@ did not complete; other SDF versions were not run. This limitation is retained.
 
 ## Independent teammate route
 
-[Optimization-attempts / ppa_comparison.md](https://github.com/Jason920819/UT-VLSI1-Light-weighted-AXI3/blob/Optimization-attempts/docs/ppa_comparison.md)
+[Optimization-attempts / ppa_comparison.md](https://github.com/Jason920819/lightweight-axi3-interconnect/blob/Optimization-attempts/docs/ppa_comparison.md)
 reports skid/FIFO/16-beat/clock-gating work with DC ideal-clock timing and
 vectorless power, different I/O/clock assumptions and no post-route result in
 that report. Its gated netlists are reported as not simulated/formally checked.
